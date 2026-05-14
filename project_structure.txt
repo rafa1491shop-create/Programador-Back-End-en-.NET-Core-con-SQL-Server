@@ -1,0 +1,41 @@
+PatientsAPI/
+├── PatientsAPI.sln
+│
+├── src/
+│   └── PatientsAPI/
+│       ├── PatientsAPI.csproj
+│       ├── Program.cs
+│       ├── appsettings.json
+│       │
+│       ├── Domain/
+│       │   └── Entities/
+│       │       └── Patient.cs
+│       │
+│       ├── Application/
+│       │   ├── DTOs/
+│       │   │   ├── PatientCreateDto.cs
+│       │   │   ├── PatientUpdateDto.cs
+│       │   │   └── PatientResponseDto.cs
+│       │   ├── Interfaces/
+│       │   │   └── IPatientService.cs
+│       │   └── Services/
+│       │       └── PatientService.cs
+│       │
+│       ├── Infrastructure/
+│       │   ├── Data/
+│       │   │   └── AppDbContext.cs
+│       │   └── Repositories/
+│       │       ├── IPatientRepository.cs
+│       │       └── PatientRepository.cs
+│       │
+│       └── WebAPI/
+│           ├── Controllers/
+│           │   └── PatientsController.cs
+│           └── Middleware/
+│               └── ErrorHandlingMiddleware.cs
+│
+└── tests/
+    └── PatientsAPI.Tests/
+        ├── PatientsAPI.Tests.csproj
+        └── Controllers/
+            └── PatientsControllerTests.cs
