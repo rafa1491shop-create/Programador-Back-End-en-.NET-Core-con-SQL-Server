@@ -1,0 +1,42 @@
+patients-app/
+├── src/
+│   ├── app/
+│   │   ├── core/
+│   │   │   ├── interceptors/
+│   │   │   │   └── error.interceptor.ts        ← manejo global de errores
+│   │   │   └── models/
+│   │   │       ├── patient.model.ts
+│   │   │       └── paged-result.model.ts
+│   │   │
+│   │   ├── shared/
+│   │   │   └── shared.module.ts                ← PrimeNG + FormsModule re-exportados
+│   │   │
+│   │   ├── patients/
+│   │   │   ├── patients.module.ts
+│   │   │   ├── patients-routing.module.ts
+│   │   │   │
+│   │   │   ├── services/
+│   │   │   │   └── patient.service.ts          ← HttpClient + endpoints
+│   │   │   │
+│   │   │   ├── components/
+│   │   │   │   ├── patient-list/
+│   │   │   │   │   ├── patient-list.component.ts
+│   │   │   │   │   └── patient-list.component.html
+│   │   │   │   ├── patient-form/
+│   │   │   │   │   ├── patient-form.component.ts
+│   │   │   │   │   └── patient-form.component.html
+│   │   │   │   └── patient-detail/
+│   │   │   │       ├── patient-detail.component.ts
+│   │   │   │       └── patient-detail.component.html
+│   │   │   └── patients.module.ts
+│   │   │
+│   │   ├── app-routing.module.ts
+│   │   ├── app.module.ts
+│   │   └── app.component.ts
+│   │
+│   └── environments/
+│       └── environment.ts                      ← apiUrl base
+│
+├── angular.json
+├── package.json
+└── README.md
